@@ -1,0 +1,75 @@
+.project-color-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; margin-top: 5px; }
+.project-status-badge { font-size: 11px; font-weight: 600; padding: 3px 8px; border-radius: 99px; }
+.project-name { font-size: 16px; font-weight: 700; margin-bottom: 6px; }
+.project-desc { font-size: 12px; color: var(--text2); line-height: 1.5; margin-bottom: 16px; }
+.project-progress-section { margin-bottom: 16px; }
+.project-meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.project-meta span { font-size: 12px; color: var(--text2); }
+.project-meta strong { font-family:'Syne',sans-serif; font-size: 14px; color: var(--accent); }
+.member-stack { display: flex; }
+.member-stack .avatar { border: 2px solid var(--surface); margin-right: -8px; }
+.member-stack .avatar:last-child { margin-right: 0; }
+.project-footer { display: flex; align-items: center; justify-content: space-between; margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--border); }
+.deadline-tag { display: flex; align-items: center; gap: 5px; font-size: 11px; color: var(--text3); }
+.task-count-tag { font-size: 11px; background: var(--bg2); padding: 3px 8px; border-radius: 99px; color: var(--text2); font-weight: 500; }
+
+/* ── Kanban ── */
+.kanban-board { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; min-height: calc(100vh - 200px); }
+.kanban-col { display: flex; flex-direction: column; gap: 12px; }
+.kanban-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 14px; border-radius: 12px; margin-bottom: 4px;
+}
+.kanban-header-left { display: flex; align-items: center; gap: 8px; }
+.kanban-dot { width: 8px; height: 8px; border-radius: 50%; }
+.kanban-label { font-size: 13px; font-weight: 700; }
+.kanban-count { font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 99px; }
+.add-task-btn {
+  width: 28px; height: 28px; border-radius: 8px; border: 1.5px dashed var(--border);
+  background: transparent; display: flex; align-items: center; justify-content: center;
+  cursor: pointer; color: var(--text3); transition: all var(--transition); font-size: 16px;
+}
+.add-task-btn:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-bg); }
+.kanban-cards { display: flex; flex-direction: column; gap: 10px; min-height: 80px; }
+.task-card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 12px; padding: 16px; cursor: pointer;
+  transition: all var(--transition); box-shadow: var(--shadow-sm);
+  position: relative;
+}
+.task-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); border-color: var(--accent); }
+.task-card.dragging { opacity: .5; transform: rotate(2deg) scale(1.02); }
+.task-priority {
+  display: inline-flex; align-items: center; gap: 4px;
+  font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px;
+  padding: 2px 7px; border-radius: 99px; margin-bottom: 10px;
+}
+.priority-high { background: var(--red-bg); color: var(--red); }
+.priority-medium { background: var(--orange-bg); color: var(--orange); }
+.priority-low { background: var(--green-bg); color: var(--green); }
+.task-card-title { font-size: 13px; font-weight: 600; margin-bottom: 10px; line-height: 1.4; }
+.task-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 12px; }
+.task-tag { font-size: 10px; font-weight: 600; padding: 2px 7px; border-radius: 99px; background: var(--bg2); color: var(--text2); }
+.task-card-footer { display: flex; align-items: center; justify-content: space-between; padding-top: 10px; border-top: 1px solid var(--border); }
+.task-deadline { display: flex; align-items: center; gap: 5px; font-size: 11px; color: var(--text3); }
+.task-deadline.overdue { color: var(--red); }
+.task-card-col-drop {
+  background: var(--bg2); border: 2px dashed var(--border);
+  border-radius: 12px; min-height: 60px; display: flex;
+  align-items: center; justify-content: center; color: var(--text3);
+  font-size: 12px; transition: all var(--transition);
+}
+.task-card-col-drop.drag-over { border-color: var(--accent); background: var(--accent-bg); color: var(--accent); }
+
+/* ── Calendar ── */
+.calendar-header { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
+.cal-nav-btn {
+  width: 36px; height: 36px; border-radius: 8px; border: 1.5px solid var(--border);
+  background: transparent; cursor: pointer; transition: all var(--transition);
+  display: flex; align-items: center; justify-content: center; color: var(--text2);
+}
+.cal-nav-btn:hover { background: var(--bg2); color: var(--text); border-color: var(--accent); }
+.cal-month-label { font-family:'Syne',sans-serif; font-size: 22px; font-weight: 700; }
+.cal-view-toggle { margin-left: auto; display: flex; background: var(--bg2); border-radius: 8px; padding: 3px; }
+.calendar-grid { display: grid; grid-template-columns: repeat(7,1fr); gap: 1px; background: var(--border); border-radius: 12px; overflow: hidden; }
+.cal-day-header { background: var(--surface2); padding: 10px; text-align: center; font-size: 11px; font-weight: 700; color: var(--text3); text-transform: uppercase; letter- 
